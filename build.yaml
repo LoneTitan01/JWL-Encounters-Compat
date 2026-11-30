@@ -1,0 +1,5 @@
+# Settings for generate.py and build.py. Relative paths resolve from the repo root.
+# divine: LSLib's Divine.exe (generate.py reads .lsf templates with it; build.py packs with it).
+divine: 'Z:\Personal\LSLib Divine Tool\Tools\Divine.exe'
+# mod_examples: folder holding the extracted Encounters Overhaul, Act Two Expansion and BG3 reference data.
+mod_examples: 'Z:\Personal\Gunslinger-Class\examples'

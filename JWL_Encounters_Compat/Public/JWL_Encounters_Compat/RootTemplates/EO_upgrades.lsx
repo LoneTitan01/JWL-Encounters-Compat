@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="0" revision="9" build="0" lslib_meta="v1,bswap_guids" />
+	<region id="Templates">
+		<node id="Templates">
+			<children>
+				<node id="GameObjects">
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="4201fbe2-481d-5b53-a9de-ec0d3da724c2" />
+					<attribute id="ParentTemplateId" type="FixedString" value="cf42b0d0-89d8-4756-b6d7-1e258dceeab0" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_MAG_SkullLords_Quarterstaff_UP1" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_MAG_SkullLords_Quarterstaff_UP1" />
+					<attribute id="Type" type="FixedString" value="item" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="7469d9ed-7312-580e-9491-43ce8e48929d" />
+					<attribute id="ParentTemplateId" type="FixedString" value="a07f2e91-e084-4fe5-9dbb-ef7de76a3c0a" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_SickleOfBOOOAL_UP1" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_SickleOfBOOOAL_UP1" />
+					<attribute id="Type" type="FixedString" value="item" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="74c1ec03-9964-5793-b5fd-1c4e75f5ba65" />
+					<attribute id="ParentTemplateId" type="FixedString" value="a07f2e91-e084-4fe5-9dbb-ef7de76a3c0a" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_SickleOfBOOOAL_UP2" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_SickleOfBOOOAL_UP2" />
+					<attribute id="Type" type="FixedString" value="item" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="bfcb670f-94ca-574f-b6a1-41139c68d7da" />
+					<attribute id="ParentTemplateId" type="FixedString" value="a07f2e91-e084-4fe5-9dbb-ef7de76a3c0a" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_SickleOfBOOOAL_UP3" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_SickleOfBOOOAL_UP3" />
+					<attribute id="Type" type="FixedString" value="item" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="4bfc27c4-5e71-58b8-89c9-26e60ea48b29" />
+					<attribute id="ParentTemplateId" type="FixedString" value="1a0860bf-aa35-4ac4-b98b-2f9fb04426bd" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_Revitalizing_Warpick_UP1" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_Revitalizing_Warpick_UP1" />
+					<attribute id="Type" type="FixedString" value="item" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="452062df-cd90-520e-bb35-8ef7ff9ca139" />
+					<attribute id="ParentTemplateId" type="FixedString" value="1a0860bf-aa35-4ac4-b98b-2f9fb04426bd" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_Revitalizing_Warpick_UP2" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_Revitalizing_Warpick_UP2" />
+					<attribute id="Type" type="FixedString" value="item" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="98bbe259-cc1c-5b80-9002-2ce9bd0be603" />
+					<attribute id="ParentTemplateId" type="FixedString" value="3b44007e-eb36-4c03-b367-6619299b6994" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_ThornBlade_Scimitar_UP1" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_ThornBlade_Scimitar_UP1" />
+					<attribute id="Type" type="FixedString" value="item" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="a8390c40-f164-5e72-8bdb-485ac644d0de" />
+					<attribute id="ParentTemplateId" type="FixedString" value="3b44007e-eb36-4c03-b367-6619299b6994" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_ThornBlade_Scimitar_UP2" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_ThornBlade_Scimitar_UP2" />
+					<attribute id="Type" type="FixedString" value="item" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="Description" type="TranslatedString" handle="be1179ce-8b9f-47a8-9607-d0a937006294" version="1" />
+					<attribute id="DisplayName" type="TranslatedString" handle="a79efb8a-feaf-488d-beeb-116c39fa6320" version="1" />
+					<attribute id="Flag" type="int32" value="0" />
+					<attribute id="Icon" type="FixedString" value="Item_QUEST_FOR_SussurSickle" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="b1ed4880-b13f-5c23-a371-98d7de829c96" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_Sickle_NightwalkersClaw_UP1" />
+					<attribute id="ParentTemplateId" type="FixedString" value="6b95bb45-41c3-4954-ac2f-ef1aa169b0b6" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_Sickle_NightwalkersClaw_UP1" />
+					<attribute id="TechnicalDescription" type="TranslatedString" handle="980fab5f-f740-4a1c-a36d-ae94374c900c" version="1" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144537400540921856" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="Description" type="TranslatedString" handle="45bb8649-b673-49c3-b34f-7b2a08d2a3d0" version="2" />
+					<attribute id="DisplayName" type="TranslatedString" handle="45cdb1d4-0e81-48ad-a242-f5ee8f0df953" version="2" />
+					<attribute id="ExamineRotation" type="fvec3" value="65 180 0" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="09995bd2-d236-5221-8cfd-67e1c4ceb8fa" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_Staff_Ebonbone_UP1" />
+					<attribute id="ParentTemplateId" type="FixedString" value="81d1c0d2-ed2d-4261-9ea0-2b29c1cc21f5" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_Staff_Ebonbone_UP1" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209023" />
+					<children>
+						<node id="Tags">
+							<children>
+								<node id="Tag">
+									<attribute id="Object" type="guid" value="983087c8-c9d3-4a87-bc69-65f9329666c8" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="Description" type="TranslatedString" handle="45bb8649-b673-49c3-b34f-7b2a08d2a3d0" version="2" />
+					<attribute id="DisplayName" type="TranslatedString" handle="45cdb1d4-0e81-48ad-a242-f5ee8f0df953" version="2" />
+					<attribute id="ExamineRotation" type="fvec3" value="65 180 0" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="MapKey" type="FixedString" value="f946e69f-c914-5375-ab91-359e7e20f593" />
+					<attribute id="Name" type="LSString" value="JWLEC_EO_Staff_Ebonbone_UP2" />
+					<attribute id="ParentTemplateId" type="FixedString" value="81d1c0d2-ed2d-4261-9ea0-2b29c1cc21f5" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_EO_Staff_Ebonbone_UP2" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115207403209023" />
+					<children>
+						<node id="Tags">
+							<children>
+								<node id="Tag">
+									<attribute id="Object" type="guid" value="983087c8-c9d3-4a87-bc69-65f9329666c8" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

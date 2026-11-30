@@ -1,0 +1,7 @@
+# Extracted third-party mods
+examples/
+
+# build.py output
+Staging/
+Packages/
+__pycache__/

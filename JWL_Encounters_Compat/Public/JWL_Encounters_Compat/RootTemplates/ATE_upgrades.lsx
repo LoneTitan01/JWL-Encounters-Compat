@@ -1,0 +1,1237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="7" revision="1" build="3" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="Templates">
+		<node id="Templates">
+			<children>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="14a171ad-5342-52a6-95c4-822bef7b7c62" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_HUM_Lancespear_A_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="6dc63d1d-9efc-4031-b8bb-34684196286b" />
+					<attribute id="VisualTemplate" type="FixedString" value="1708594a-b10b-0394-afee-543f9af7dfd3" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="06600f91-fe3d-afa8-46e7-993244d56661" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h2f8a476bgcfa9gc058g10b9gec87dd348d4d" version="3" />
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Spear_A_0" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_HUM_Lancespear_A_UP1" />
+					<attribute id="LevelOverride" type="int32" value="-1" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="Description" type="TranslatedString" handle="hbd0b7045ge279ga441g705dg0fa83578cb0a" version="3" />
+					<attribute id="EquipmentTypeID" type="guid" value="ff959027-4390-44e3-b363-0eacc8134ba6" />
+					<attribute id="IsInspector" type="bool" value="True" />
+					<children>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.03219127 -0.016657332 -0.91488945" />
+									<attribute id="Max" type="fvec3" value="0.03259521 0.030882372 0.25109732" />
+									<attribute id="Radius" type="float" value="0.2920068" />
+									<attribute id="Height" type="float" value="0.047539704" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.06438254 -0.016657332 -1.8297789" />
+									<attribute id="Max" type="fvec3" value="0.06519042 0.030882372 0.50219464" />
+									<attribute id="Radius" type="float" value="0.5840136" />
+									<attribute id="Height" type="float" value="0.047539704" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.06438254 -0.016657332 -1.8297789" />
+									<attribute id="Max" type="fvec3" value="0.06519042 0.030882372 0.50219464" />
+									<attribute id="Radius" type="float" value="0.5840136" />
+									<attribute id="Height" type="float" value="0.047539704" />
+								</node>
+							</children>
+						</node>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="Empty" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="ec0e4929-976d-5b39-8002-51dd1f9a8bc7" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_HUM_Shortbow_Druid_A_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="c5403c1d-f372-43e1-927a-9189e9e3545d" />
+					<attribute id="VisualTemplate" type="FixedString" value="e97dc5f0-e494-b296-3079-b8c616722a15" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="acd603f2-ecae-a285-a65a-258f2f6e1b23" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h8411ae79g5855g94c6g6b7eg0c8fbc3c214f" version="6" />
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Shortbow_A_1" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_HUM_Shortbow_Druid_A_UP1" />
+					<attribute id="LevelOverride" type="int32" value="-1" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="Description" type="TranslatedString" handle="hab064ef5g99bdg360agabd0g1b7830d3dda5" version="6" />
+					<attribute id="EquipmentTypeID" type="guid" value="520bf44f-b723-4e61-8d59-19ba47a7c1ca" />
+					<attribute id="IsInspector" type="bool" value="True" />
+					<children>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="Empty" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="7846db98-9051-5d91-a8a5-c4d4f09a7b4c" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_MAG_WPN_HUM_Dagger_Return_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="569b0f3d-abcd-4b01-aaf0-979091288163" />
+					<attribute id="VisualTemplate" type="FixedString" value="ce9033c1-5354-8638-8e85-19b352e8f2eb" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="ed38fffa-52ba-686f-c008-11bf93d0e793" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hff65d323g6d22g59f5g9d41gbc2205a78a49" version="4" />
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Dagger_A_2" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_MAG_WPN_HUM_Dagger_Return_UP1" />
+					<attribute id="LevelOverride" type="int32" value="-1" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="Description" type="TranslatedString" handle="hf38756cfgb5feg389eg94cfg9aaf767b5f39" version="4" />
+					<attribute id="EquipmentTypeID" type="guid" value="2d85d633-d496-44a1-a643-0e95ef879a6d" />
+					<attribute id="IsInspector" type="bool" value="True" />
+					<children>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="Empty" />
+								</node>
+							</children>
+						</node>
+						<node id="StatusList">
+							<children>
+								<node id="Status">
+									<attribute id="Object" type="FixedString" value="MAG_TRICKSTER_RETURN_BOND_UNI" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="5fef4e9f-bd1e-5f7d-8b03-66aae9d96c8b" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_HUM_Katana_B_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="344ac552-11ff-4150-8bb4-7eed8fb78588" />
+					<attribute id="VisualTemplate" type="FixedString" value="f3753988-237d-d6eb-1ee7-cf9d84d77022" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="055d2b80-e866-e75c-358f-0657933137d9" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hdc4795ecg7153ga4d1g4577g7568ebc6b6e1" version="5" />
+					<attribute id="CoverAmount" type="uint8" value="0" />
+					<attribute id="CanClimbOn" type="bool" value="False" />
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="ShootThroughType" type="int8" value="6" />
+					<attribute id="CanClickThrough" type="bool" value="False" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="WalkOn" type="bool" value="False" />
+					<attribute id="Wadable" type="bool" value="False" />
+					<attribute id="LoopSound" type="FixedString" value="" />
+					<attribute id="SoundInitEvent" type="FixedString" value="" />
+					<attribute id="SoundAttenuation" type="int16" value="-1" />
+					<attribute id="IsPointerBlocker" type="bool" value="False" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Katana_A" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_HUM_Katana_B_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="hb7d7e8adgfb89gac04gf173gf35a977a2c5e" version="5" />
+					<children>
+						<node id="Tags">
+							<children>
+								<node id="Tag">
+									<attribute id="Object" type="guid" value="abadcad5-9229-4999-8c7a-cd557ff2c95c" />
+								</node>
+							</children>
+						</node>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.060934294 -0.032877326 -1.2886951" />
+									<attribute id="Max" type="fvec3" value="0.050244045 0.066942975 0.26228333" />
+									<attribute id="Radius" type="float" value="0.212115" />
+									<attribute id="Height" type="float" value="0.163168" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.060934294 -0.032877326 -1.2886951" />
+									<attribute id="Max" type="fvec3" value="0.050244045 0.066942975 0.26228333" />
+									<attribute id="Radius" type="float" value="0.42423" />
+									<attribute id="Height" type="float" value="0.163168" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.060934294 -0.032877326 -1.2886951" />
+									<attribute id="Max" type="fvec3" value="0.050244045 0.066942975 0.26228333" />
+									<attribute id="Radius" type="float" value="0.42423" />
+									<attribute id="Height" type="float" value="0.163168" />
+								</node>
+							</children>
+						</node>
+						<node id="Equipment">
+							<children>
+								<node id="ShortHair" />
+								<node id="LongHair" />
+								<node id="WavyShortHair" />
+								<node id="WavyLongHair" />
+								<node id="CurlyShortHair" />
+								<node id="CurlyLongHair" />
+								<node id="DreadShortHair" />
+								<node id="DreadLongHair" />
+								<node id="AfroShortHair" />
+								<node id="AfroLongHair" />
+								<node id="Visuals" />
+								<node id="ParentRace" />
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="4dc3e298-f2a0-5afb-a1ad-87de25b2a18a" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_MAG_WPN_Scimitar_Water_Myrmidon_B_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="dcd46d13-d316-492a-a350-8e7492bce9c4" />
+					<attribute id="VisualTemplate" type="FixedString" value="ed5227ba-8000-d994-34f0-5835b94e6d58" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="9c902c95-c613-3f6e-66d9-6db9058231c5" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h9e5e0dc1gd66eg0dd3g6df5g2f4ee0fa277d" version="1" />
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_MAG_WPN_Scimitar_Water_Myrmidon_B_UP1" />
+					<attribute id="LevelOverride" type="int32" value="-1" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="Description" type="TranslatedString" handle="h6271889cg876egd304gd362g3455b0214481" version="1" />
+					<attribute id="EquipmentTypeID" type="guid" value="12b80df8-aaf1-4543-84fa-c44622e451b5" />
+					<attribute id="IsInspector" type="bool" value="True" />
+					<children>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.042398997 -0.0035693394 -0.4632405" />
+									<attribute id="Max" type="fvec3" value="0.07180817 0.03449666 0.09887648" />
+									<attribute id="Radius" type="float" value="0.212115" />
+									<attribute id="Height" type="float" value="0.163168" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.08479799 -0.009525765 -0.926481" />
+									<attribute id="Max" type="fvec3" value="0.14361633 0.04045308 0.1975981" />
+									<attribute id="Radius" type="float" value="0.42423" />
+									<attribute id="Height" type="float" value="0.163168" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.08479799 -0.0035693394 -0.926481" />
+									<attribute id="Max" type="fvec3" value="0.14361633 0.03449666 0.19775295" />
+									<attribute id="Radius" type="float" value="0.42423" />
+									<attribute id="Height" type="float" value="0.163168" />
+								</node>
+							</children>
+						</node>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="Empty" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="dd732d86-ffce-5a6e-8fb5-43ae2b41a409" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Battleaxe_Firbolg_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="d5712e24-ce9e-42ce-8fad-6e049b62c28c" />
+					<attribute id="VisualTemplate" type="FixedString" value="8365fa47-f632-184b-7ca2-066a6af4af6f" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="dfb6ca9d-07e2-e37e-5dd9-e47fdc753df9" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h3efb676eg2d3ag210eg4876ga3bfd0105eb9" version="3" />
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Greataxe_A_1" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Battleaxe_Firbolg_UP1" />
+					<attribute id="LevelOverride" type="int32" value="-1" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="Description" type="TranslatedString" handle="hd5867906g2fbag88b3g53c6gb6e246fee0bc" version="3" />
+					<attribute id="EquipmentTypeID" type="guid" value="62ff4f7c-0724-43fa-997b-ef0c486a5573" />
+					<attribute id="IsInspector" type="bool" value="True" />
+					<children>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.12300897 -0.00082212314 -0.6482352" />
+									<attribute id="Max" type="fvec3" value="0.09072898 0.052594125 0.1435194" />
+									<attribute id="Radius" type="float" value="0.141724" />
+									<attribute id="Height" type="float" value="0.0765833" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.16176711 -0.014978074 -0.88626015" />
+									<attribute id="Max" type="fvec3" value="0.10147829 0.037060536 0.4109869" />
+									<attribute id="Radius" type="float" value="0.283448" />
+									<attribute id="Height" type="float" value="0.0765833" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.16176711 -0.0149780745 -0.8862601" />
+									<attribute id="Max" type="fvec3" value="0.10147829 0.037060536 0.41098696" />
+									<attribute id="Radius" type="float" value="0.283448" />
+									<attribute id="Height" type="float" value="0.0765833" />
+								</node>
+							</children>
+						</node>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="Empty" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="90a97489-993a-50b9-81d5-773bf9073865" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Trident_Water_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="80c499a7-d2e6-4fe2-bd17-8b393adaef37" />
+					<attribute id="VisualTemplate" type="FixedString" value="3ac9e2c4-4d87-1e0c-6a72-0dfb59397e25" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="7efa0b4c-cbf0-94af-0f6b-9fb9c9a735ac" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h6fa3779dg0ba4ge293g367cge43a3c7cd13a" version="1" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Trident_Water_UP1" />
+					<children>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.18183595 -0.09553678 -1.8090948" />
+									<attribute id="Max" type="fvec3" value="0.18127793 0.11107485 0.5059022" />
+									<attribute id="Radius" type="float" value="0.2962395" />
+									<attribute id="Height" type="float" value="0.07162" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.18183595 -0.09553678 -1.8090948" />
+									<attribute id="Max" type="fvec3" value="0.18127793 0.11107485 0.5059022" />
+									<attribute id="Radius" type="float" value="0.592479" />
+									<attribute id="Height" type="float" value="0.07162" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.18183595 -0.09553678 -1.8090948" />
+									<attribute id="Max" type="fvec3" value="0.18127793 0.11107485 0.5059022" />
+									<attribute id="Radius" type="float" value="0.592479" />
+									<attribute id="Height" type="float" value="0.07162" />
+								</node>
+							</children>
+						</node>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="5b137596-08e2-58e3-b691-bf81eda5e98f" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_Crossbow_Gnomish_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="509dd5c3-7c72-4335-9b23-19a14a884f2e" />
+					<attribute id="DisplayName" type="TranslatedString" handle="ha85a9a10g54c8g1d20gb396ge897faf4e549" version="2" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_Crossbow_Gnomish_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="ls::TranslatedStringRepository::s_HandleUnknown" version="0" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="62606bc0-64a1-5f70-8408-4cb7c67e6dcb" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_SickleOfSlicing_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="cd50dd17-b1ed-4e8d-8825-ffc1e3cc19e0" />
+					<attribute id="VisualTemplate" type="FixedString" value="75591a35-305c-4a52-b74d-03f8378a2b4a" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="ff671682-947b-4430-a8fb-9b1afa82f77c" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h12efcd2dg92d5g61dbgea43gd23bc8479551" version="4" />
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Sickle_A_0" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_SickleOfSlicing_UP1" />
+					<attribute id="LevelOverride" type="int32" value="-1" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="Description" type="TranslatedString" handle="h8809a205g0059g11ddg1b97gc41376a93f3b" version="2" />
+					<attribute id="EquipmentTypeID" type="guid" value="2b95bdd2-317f-41c1-9ec0-5fa08b888b0a" />
+					<attribute id="IsInspector" type="bool" value="True" />
+					<children>
+						<node id="Tags">
+							<children>
+								<node id="Tag">
+									<attribute id="Object" type="guid" value="abadcad5-9229-4999-8c7a-cd557ff2c95c" />
+								</node>
+							</children>
+						</node>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.053415805 -0.00064346567 -0.19788095" />
+									<attribute id="Max" type="fvec3" value="0.09546009 0.02816433 0.08217928" />
+									<attribute id="Radius" type="float" value="0.0833395" />
+									<attribute id="Height" type="float" value="0.0374908" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.10683161 -0.00064346567 -0.3957619" />
+									<attribute id="Max" type="fvec3" value="0.19092017 0.02816433 0.16435856" />
+									<attribute id="Radius" type="float" value="0.166679" />
+									<attribute id="Height" type="float" value="0.0374908" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.10683161 -0.00064346567 -0.3957619" />
+									<attribute id="Max" type="fvec3" value="0.19092017 0.02816433 0.16435856" />
+									<attribute id="Radius" type="float" value="0.166679" />
+									<attribute id="Height" type="float" value="0.0374908" />
+								</node>
+							</children>
+						</node>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="Empty" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="699952a1-1c4f-5a58-9633-7aea0b3f77b0" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_Greatsword_Spellcaster_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="d1082e88-b1e2-479d-913f-1413784d95a1" />
+					<attribute id="VisualTemplate" type="FixedString" value="bfaa0020-b21f-5195-37b2-7adf50b7907a" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="928451e2-5f3a-6d4c-8e9b-182ce189114b" />
+					<attribute id="DisplayName" type="TranslatedString" handle="ha12aa060gba26gca92g036dgdd24ca72a8d8" version="6" />
+					<attribute id="CoverAmount" type="uint8" value="0" />
+					<attribute id="CanClimbOn" type="bool" value="False" />
+					<attribute id="CanShootThrough" type="bool" value="False" />
+					<attribute id="ShootThroughType" type="int8" value="6" />
+					<attribute id="CanClickThrough" type="bool" value="False" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="WalkOn" type="bool" value="False" />
+					<attribute id="Wadable" type="bool" value="False" />
+					<attribute id="LoopSound" type="FixedString" value="" />
+					<attribute id="SoundInitEvent" type="FixedString" value="" />
+					<attribute id="SoundAttenuation" type="int16" value="-1" />
+					<attribute id="IsPointerBlocker" type="bool" value="False" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_Greatsword_Spellcaster_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="ls::TranslatedStringRepository::s_HandleUnknown" version="0" />
+					<attribute id="EquipmentTypeID" type="guid" value="8ac2eb82-8563-4657-8c4c-1507573978d7" />
+					<children>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.0793875 -0.015371 -0.804635" />
+									<attribute id="Max" type="fvec3" value="0.0793875 0.03607 0.163658" />
+									<attribute id="Radius" type="float" value="0.2330765" />
+									<attribute id="Height" type="float" value="0.0783766" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.158775 -0.015371 -1.60927" />
+									<attribute id="Max" type="fvec3" value="0.158775 0.03607 0.327316" />
+									<attribute id="Radius" type="float" value="0.466153" />
+									<attribute id="Height" type="float" value="0.0783766" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.158775 -0.015371 -1.60927" />
+									<attribute id="Max" type="fvec3" value="0.158775 0.03607 0.327316" />
+									<attribute id="Radius" type="float" value="0.466153" />
+									<attribute id="Height" type="float" value="0.0783766" />
+								</node>
+							</children>
+						</node>
+						<node id="Equipment">
+							<children>
+								<node id="ShortHair" />
+								<node id="LongHair" />
+								<node id="WavyShortHair" />
+								<node id="WavyLongHair" />
+								<node id="CurlyShortHair" />
+								<node id="CurlyLongHair" />
+								<node id="DreadShortHair" />
+								<node id="DreadLongHair" />
+								<node id="AfroShortHair" />
+								<node id="AfroLongHair" />
+								<node id="Visuals" />
+								<node id="ParentRace" />
+							</children>
+						</node>
+						<node id="StatusList">
+							<children>
+								<node id="Status">
+									<attribute id="Object" type="FixedString" value="MAG_MELEE_CASTER_BOON" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="cf441c6c-c62c-58ee-b915-a16ea3e83077" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_Javelin_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="0a7adc8d-b561-4f81-a8f2-ec07b5d54955" />
+					<attribute id="VisualTemplate" type="FixedString" value="974e50d2-4d46-7a21-c3d2-f1a29c8bc7f9" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="162f24ed-193a-27a9-052a-765cb07d3732" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h760053d5ga05dgd25fgaa57g7a3fb89fa2b4" version="4" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Javelin_A_2" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_Javelin_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="hdaccce15gd659g7b47g2312gec689686f20a" version="4" />
+					<attribute id="EquipmentTypeID" type="guid" value="c9f1412d-51e6-4606-ab4f-04522034af56" />
+					<children>
+						<node id="Tags">
+							<children>
+								<node id="Tag">
+									<attribute id="Object" type="guid" value="a89c04e3-37a4-4dca-b6c5-12044f5d0aa9" />
+								</node>
+							</children>
+						</node>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="StatusList">
+							<children>
+								<node id="Status">
+									<attribute id="Object" type="FixedString" value="MAG_JAVELIN_RETURN_BOND_UNI" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="3802402e-ed96-5268-9f84-2f5fc4a1cfad" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Shortsword_Ice_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="91b72625-27da-4d2f-b97f-3c74ccf76e91" />
+					<attribute id="VisualTemplate" type="FixedString" value="00c3c1d9-c723-c8c9-9251-97d6dda9e700" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="39a955c8-3039-cf14-0a7e-a3e15d62a0cf" />
+					<attribute id="RecieveDecal" type="bool" value="True" />
+					<attribute id="Scale" type="float" value="1.2" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hefdb9a2fg9f32g2c8bg2337g4b17ccde6fdc" version="4" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Moonblade_A" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Shortsword_Ice_UP1" />
+					<attribute id="EquipSound" type="FixedString" value="c0c9b3e7-b3bc-2cbc-9de5-0a148cb098cc" />
+					<attribute id="UnequipSound" type="FixedString" value="f69d46c0-213b-038a-5281-9533b61dca7b" />
+					<attribute id="Description" type="TranslatedString" handle="h5dc1cba7g2348g038fg832bg474e990c5ee6" version="4" />
+					<attribute id="EquipmentTypeID" type="guid" value="edb9b30a-3db2-4a36-b77d-fdfb5eda50f4" />
+					<children>
+						<node id="Tags">
+							<children>
+								<node id="Tag">
+									<attribute id="Object" type="guid" value="abadcad5-9229-4999-8c7a-cd557ff2c95c" />
+								</node>
+							</children>
+						</node>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.031581 -0.004015 -0.2699885" />
+									<attribute id="Max" type="fvec3" value="0.031581 0.026244 0.093103" />
+									<attribute id="Radius" type="float" value="0.212115" />
+									<attribute id="Height" type="float" value="0.163168" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.07637639 -0.01570224 -0.6245204" />
+									<attribute id="Max" type="fvec3" value="0.06579982 0.01570224 0.18623318" />
+									<attribute id="Radius" type="float" value="0.42423" />
+									<attribute id="Height" type="float" value="0.163168" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.063162 -0.004015 -0.539977" />
+									<attribute id="Max" type="fvec3" value="0.063162 0.026244 0.186206" />
+									<attribute id="Radius" type="float" value="0.42423" />
+									<attribute id="Height" type="float" value="0.163168" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="887d96c2-d1e0-5287-8b5d-d5bdaa6687a1" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_Flail_Agility_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="baaa7f02-a9a1-4b8d-bde9-28ed7828b531" />
+					<attribute id="VisualTemplate" type="FixedString" value="21912ce1-c248-c1ca-e1fa-3501efd83d96" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="dca25c6d-1ed9-d570-69bb-7ef28bea94e9" />
+					<attribute id="RecieveDecal" type="bool" value="False" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h6adad361g4da1ge999g7f1cg71194cf0e983" version="3" />
+					<attribute id="CanShootThrough" type="bool" value="False" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_Flail_Air_Myrmidon_A" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_Flail_Agility_UP1" />
+					<attribute id="LevelOverride" type="int32" value="-1" />
+					<attribute id="TreasureOnDestroy" type="bool" value="True" />
+					<attribute id="CanBePickedUp" type="bool" value="True" />
+					<attribute id="CanBeMoved" type="bool" value="True" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="EquipSound" type="FixedString" value="c0c9b3e7-b3bc-2cbc-9de5-0a148cb098cc" />
+					<attribute id="UnequipSound" type="FixedString" value="f69d46c0-213b-038a-5281-9533b61dca7b" />
+					<attribute id="ImpactSound" type="FixedString" value="a77249ac-7929-43de-b1a2-9690a7a71024" />
+					<attribute id="InventoryMoveSound" type="FixedString" value="a77249ac-7929-43de-b1a2-9690a7a71024" />
+					<attribute id="DropSound" type="FixedString" value="a77249ac-7929-43de-b1a2-9690a7a71024" />
+					<attribute id="PickupSound" type="FixedString" value="28ea7a9f-b66a-3410-7985-d7cd5cb896f0" />
+					<attribute id="Description" type="TranslatedString" handle="haab2e10ag7493g58f8g91dcge7529f248188" version="2" />
+					<attribute id="EquipmentTypeID" type="guid" value="ccab7523-374c-49b4-96c7-8bf3e5b9c1ca" />
+					<attribute id="Faction" type="guid" value="376e33c4-dd15-4c46-a586-87d8b421a0c7" />
+					<attribute id="IsInspector" type="bool" value="True" />
+					<attribute id="CanJoinCombat" type="bool" value="True" />
+					<children>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.15269378 -0.16617727 -0.93135196" />
+									<attribute id="Max" type="fvec3" value="0.15269378 0.16617751 0.19281882" />
+									<attribute id="Radius" type="float" value="0.5620854" />
+									<attribute id="Height" type="float" value="0.33235478" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.15269378 -0.16617727 -0.93135196" />
+									<attribute id="Max" type="fvec3" value="0.15269378 0.16617751 0.19281882" />
+									<attribute id="Radius" type="float" value="0.5620854" />
+									<attribute id="Height" type="float" value="0.33235478" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.15269378 -0.16617727 -0.93135196" />
+									<attribute id="Max" type="fvec3" value="0.15269378 0.16617751 0.19281882" />
+									<attribute id="Radius" type="float" value="0.5620854" />
+									<attribute id="Height" type="float" value="0.33235478" />
+								</node>
+							</children>
+						</node>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="Empty" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="a683b176-5bfe-5ffb-8c1b-704da1f8cfa4" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Shortsword_GithAssassin_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="4b54911a-a32d-48ad-8691-ff28801e1275" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h06a88e4cg4c07gbeebg6466g9dd80b404e66" version="3" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_GTY_Shortsword_A_LowHP_IncreasedDamagePsychic" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Shortsword_GithAssassin_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="ls::TranslatedStringRepository::s_HandleUnknown" version="0" />
+					<children>
+						<node id="Tags">
+							<children>
+								<node id="Tag">
+									<attribute id="Object" type="guid" value="7b96246c-54ba-43ea-b01d-4e0b20ad35f1" />
+								</node>
+							</children>
+						</node>
+						<node id="OnUsePeaceActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="7" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="06346da5-2ed5-4af1-b803-4066a505e662" />
+											<attribute id="Conditions" type="LSString" value="Tagged('REALLY_GALE', context.Source) and not Tagged('ORI_GALE_DONEWITHITEMS', context.Source)" />
+											<attribute id="StatsId" type="FixedString" value="ORI_GALE_AVATAR_CONSUMEITEM" />
+											<attribute id="StatusDuration" type="int32" value="0" />
+											<attribute id="Consume" type="bool" value="True" />
+											<attribute id="IsHiddenStatus" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="829a77d3-8469-51b8-a0c9-b0dcbba73cb2" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Staff_Sun_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="6835bc61-36a4-4055-889b-4931e570682a" />
+					<attribute id="VisualTemplate" type="FixedString" value="80f38c3e-a76a-dce6-fb77-af20b034cf86" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="1ed6e2da-5d1f-9b75-0e10-b907331ca8f9" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h697e72e4g0f01g3360g4633g1d8a68142f90" version="5" />
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Magicstaff_C_0" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Staff_Sun_UP1" />
+					<attribute id="LevelOverride" type="int32" value="-1" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="Description" type="TranslatedString" handle="h85e3c811g6ec4g4372gd259gf9d9c8c51e9c" version="6" />
+					<attribute id="EquipmentTypeID" type="guid" value="b428632e-3137-47aa-ae8f-ddff6fc27cc8" />
+					<attribute id="IsInspector" type="bool" value="True" />
+					<children>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="Empty" />
+								</node>
+							</children>
+						</node>
+						<node id="StatusList">
+							<children>
+								<node id="Status">
+									<attribute id="Object" type="FixedString" value="MAG_RADIANT_RADIANCE_WEAPON" />
+								</node>
+								<node id="Status">
+									<attribute id="Object" type="FixedString" value="MAG_LIGHT_DIVINE" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="232869ec-d5df-53fc-8e69-7fecf4054623" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Longsword_Necromancy_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="1865323f-b428-4791-a0a9-578841e57463" />
+					<attribute id="VisualTemplate" type="FixedString" value="aea09115-eb19-f96b-f0c7-4e9e4cdb6c28" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="04e52de8-3bc3-5321-ddf4-bd6863ab80e9" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h2ce00b83g61a2ga076g3bc4g2093940d922f" version="5" />
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Longsword_A_2" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Longsword_Necromancy_UP1" />
+					<attribute id="LevelOverride" type="int32" value="-1" />
+					<attribute id="Tooltip" type="uint8" value="2" />
+					<attribute id="Description" type="TranslatedString" handle="hdaf98243g07bdg3137g0288g940bac7a18bb" version="5" />
+					<attribute id="EquipmentTypeID" type="guid" value="f85002a2-8e0e-4a49-aa0f-f52e987d3a3a" />
+					<attribute id="IsInspector" type="bool" value="True" />
+					<children>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+						<node id="InventoryList">
+							<children>
+								<node id="InventoryItem">
+									<attribute id="Object" type="FixedString" value="Empty" />
+								</node>
+							</children>
+						</node>
+						<node id="StatusList">
+							<children>
+								<node id="Status">
+									<attribute id="Object" type="FixedString" value="MAG_NECROTIC_NECROTIC_WEAPON" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="cdb1afc9-50a6-5d5a-b476-f2aa95465c5a" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Staff_Icicle_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="6835bc61-36a4-4055-889b-4931e570682a" />
+					<attribute id="DisplayName" type="TranslatedString" handle="he95932d7g85a9g9862g99aeg020e17a25340" version="4" />
+					<attribute id="Icon" type="FixedString" value="Item_MAG_Cold_IncreaseColdDamageOnCast_Staff" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Staff_Icicle_UP1" />
+					<attribute id="ExamineRotation" type="fvec3" value="65 180 0" />
+					<attribute id="Description" type="TranslatedString" handle="h4b59d19cgfa00g6c8ag93c5gf8e1a7b15c75" version="4" />
+					<children>
+						<node id="Tags">
+							<children>
+								<node id="Tag">
+									<attribute id="Object" type="guid" value="7b96246c-54ba-43ea-b01d-4e0b20ad35f1" />
+								</node>
+								<node id="Tag">
+									<attribute id="Object" type="guid" value="983087c8-c9d3-4a87-bc69-65f9329666c8" />
+								</node>
+							</children>
+						</node>
+						<node id="OnUsePeaceActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="7" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="06346da5-2ed5-4af1-b803-4066a505e662" />
+											<attribute id="Conditions" type="LSString" value="Tagged('REALLY_GALE', context.Source) and not Tagged('ORI_GALE_DONEWITHITEMS', context.Source)" />
+											<attribute id="StatsId" type="FixedString" value="ORI_GALE_AVATAR_CONSUMEITEM" />
+											<attribute id="StatusDuration" type="int32" value="0" />
+											<attribute id="Consume" type="bool" value="True" />
+											<attribute id="IsHiddenStatus" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="8e93a28d-7d5d-57a0-9671-28c3a29f4247" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Staff_Fireflies_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="48318705-311a-4b4c-b911-18d260d6db0f" />
+					<attribute id="VisualTemplate" type="FixedString" value="a8203442-23f8-a0b2-16b9-233c1714c27e" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h14684279g02eag5317g0ac4gca0fa6c82796" version="3" />
+					<attribute id="CanShootThrough" type="bool" value="True" />
+					<attribute id="ShootThroughType" type="int8" value="6" />
+					<attribute id="WalkThrough" type="bool" value="True" />
+					<attribute id="Icon" type="FixedString" value="Item_DEN_FaithwardenStaff" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Staff_Fireflies_UP1" />
+					<attribute id="ExamineRotation" type="fvec3" value="65 180 0" />
+					<attribute id="Description" type="TranslatedString" handle="h4a3d4a25g9936ge750g31fdgcc771b717f41" version="3" />
+					<attribute id="UnknownDisplayName" type="TranslatedString" handle="hb14575b5gdac0gb019gd0beg5e36d274f2f2" version="3" />
+					<children>
+						<node id="Tags">
+							<children>
+								<node id="Tag">
+									<attribute id="Object" type="guid" value="983087c8-c9d3-4a87-bc69-65f9329666c8" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="48db2be5-2b83-5157-9f38-9c309a9b5494" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Warhammer_Smite_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="2e65cacd-f96d-46d9-b9b5-0f4fc0df190d" />
+					<attribute id="VisualTemplate" type="FixedString" value="34085952-cab4-8f10-d559-366c0354c8c2" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="d07faf74-7eb9-9987-20b6-780b4222dd09" />
+					<attribute id="DisplayName" type="TranslatedString" handle="hf3ca5b12g4382g7678gf962g7b0e06a486e7" version="7" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Azer_Warhammer_A" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Warhammer_Smite_UP1" />
+					<attribute id="IsSurfaceCloudBlocker" type="bool" value="True" />
+					<attribute id="Description" type="TranslatedString" handle="h9e756e23gf613gab88g2873gf5fb7edf4642" version="7" />
+					<children>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.15001732 -0.07558827 -0.6862577" />
+									<attribute id="Max" type="fvec3" value="0.2594979 0.08057822 0.32688034" />
+									<attribute id="Radius" type="float" value="0.0911205" />
+									<attribute id="Height" type="float" value="0.0483273" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.15001732 -0.07558827 -0.6862577" />
+									<attribute id="Max" type="fvec3" value="0.2594979 0.08057822 0.32688034" />
+									<attribute id="Radius" type="float" value="0.182241" />
+									<attribute id="Height" type="float" value="0.0483273" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.15001732 -0.07558827 -0.6862577" />
+									<attribute id="Max" type="fvec3" value="0.2594979 0.08057822 0.32688034" />
+									<attribute id="Radius" type="float" value="0.182241" />
+									<attribute id="Height" type="float" value="0.0483273" />
+								</node>
+							</children>
+						</node>
+						<node id="StatusList">
+							<children>
+								<node id="Status">
+									<attribute id="Object" type="FixedString" value="BURNING" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="26dc0616-736b-505f-ad80-13b3855f7970" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_WarPick_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="a088775a-8f75-42f2-aa74-76a3f80701fa" />
+					<attribute id="VisualTemplate" type="FixedString" value="7ce80c39-10c5-c590-826f-3206445765f2" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="33fe6ad7-373d-06a0-fcdd-873723120f78" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h13a3a5b3gbae6g4018gcd5bga2e0901510fb" version="2" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Warpick_A_1" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_WarPick_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="h3b366789g0bb9ga124g681bgc4e3befe262b" version="2" />
+					<attribute id="EquipmentTypeID" type="guid" value="bcba31b8-507e-483a-9029-2db00b3d6651" />
+					<children>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="1190d9d9-48ab-5bb1-abb2-ad88f9162ad6" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Longbow_PhantasmalKiller_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="86e3d864-309c-4c17-ba38-877ce487d481" />
+					<attribute id="VisualTemplate" type="FixedString" value="05185a12-7b88-0c0e-cf6e-623073898216" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="3b59f4aa-474c-927b-0adf-ca22245fcad9" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h38c89819g5fbdg3b4cg3eacg1d90f6959c03" version="7" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Longbow_A_1" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Longbow_PhantasmalKiller_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="h068935a8g7f39g30b8gdcb8g3912f9dd3add" version="7" />
+					<attribute id="EquipmentTypeID" type="guid" value="bf90a760-4f63-416d-969d-0ec12872e8d5" />
+					<children>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.063385226 -0.012243168 -0.45896056" />
+									<attribute id="Max" type="fvec3" value="0.10252664 0.06602054 0.45896056" />
+									<attribute id="Radius" type="float" value="0.233404" />
+									<attribute id="Height" type="float" value="0.0782637" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.12677045 -0.012243168 -0.9179211" />
+									<attribute id="Max" type="fvec3" value="0.20505328 0.06602054 0.9179211" />
+									<attribute id="Radius" type="float" value="0.466808" />
+									<attribute id="Height" type="float" value="0.0782637" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.12677045 -0.012243168 -0.9179211" />
+									<attribute id="Max" type="fvec3" value="0.20505328 0.06602054 0.9179211" />
+									<attribute id="Radius" type="float" value="0.466808" />
+									<attribute id="Height" type="float" value="0.0782637" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="013842ee-705f-5a17-8eba-44a02e86497e" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Rapier_Enfeeble_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="5c572e8e-8693-48cf-b494-2df0341f7ced" />
+					<attribute id="VisualTemplate" type="FixedString" value="465d98f8-1b89-ec70-e59a-8eb47e3b70a5" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h15932fceg3556gb64fg2202gc1abffb46c06" version="3" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Rapier_Enfeeble_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="ls::TranslatedStringRepository::s_HandleUnknown" version="0" />
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="81b61660-e9ee-5ed3-b6d2-9eae0d8735f2" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Axe_Lightning_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="7a05135d-b285-4186-8a32-a870f1684b60" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h6ee4d1c6gf6fegc244g6e9dg24c2b6ab0817" version="4" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Axe_Lightning_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="ls::TranslatedStringRepository::s_HandleUnknown" version="0" />
+					<children>
+						<node id="StatusList">
+							<children>
+								<node id="Status">
+									<attribute id="Object" type="FixedString" value="MAG_LIGHTNINGAXE_RETURN_BOND_UNI" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="b49aeeb0-8f39-5370-a5cf-6077cc53f1eb" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_MAG_Longbow_Thunder_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="86e3d864-309c-4c17-ba38-877ce487d481" />
+					<attribute id="VisualTemplate" type="FixedString" value="0a52650c-5c40-4dc2-f461-9dad6e9d110a" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="3b59f4aa-474c-927b-0adf-ca22245fcad9" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h81d75687gb419g85d3g419fg511c72cf08ff" version="3" />
+					<attribute id="Icon" type="FixedString" value="Item_WPN_HUM_Longbow_A_1" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_MAG_Longbow_Thunder_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="hfedec3a6g231bge696gd180gedc150baf067" version="3" />
+					<attribute id="EquipmentTypeID" type="guid" value="bf90a760-4f63-416d-969d-0ec12872e8d5" />
+					<children>
+						<node id="Bounds">
+							<children>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="0" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.063385226 -0.012243168 -0.45896056" />
+									<attribute id="Max" type="fvec3" value="0.10252664 0.06602054 0.45896056" />
+									<attribute id="Radius" type="float" value="0.233404" />
+									<attribute id="Height" type="float" value="0.0782637" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="1" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.12677045 -0.012243168 -0.9179211" />
+									<attribute id="Max" type="fvec3" value="0.20505328 0.06602054 0.9179211" />
+									<attribute id="Radius" type="float" value="0.466808" />
+									<attribute id="Height" type="float" value="0.0782637" />
+								</node>
+								<node id="Bound">
+									<attribute id="Type" type="uint8" value="2" />
+									<attribute id="Shape" type="uint8" value="1" />
+									<attribute id="Min" type="fvec3" value="-0.12677045 -0.012243168 -0.9179211" />
+									<attribute id="Max" type="fvec3" value="0.20505328 0.06602054 0.9179211" />
+									<attribute id="Radius" type="float" value="0.466808" />
+									<attribute id="Height" type="float" value="0.0782637" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+				<node id="GameObjects">
+					<attribute id="MapKey" type="FixedString" value="8495fa3e-0ba1-52e9-b322-3c35cf65e0ec" />
+					<attribute id="Name" type="LSString" value="JWLEC_CHI_WPN_Spear_Shadow_UP1" />
+					<attribute id="LevelName" type="FixedString" value="" />
+					<attribute id="Type" type="FixedString" value="item" />
+					<attribute id="ParentTemplateId" type="FixedString" value="9f0f1c0e-012d-44e1-9b29-86c64d2bf675" />
+					<attribute id="VisualTemplate" type="FixedString" value="bfdf2392-f7ce-c331-68a7-639c21c856bd" />
+					<attribute id="PhysicsTemplate" type="FixedString" value="9f4c6f2b-cb54-d295-4f36-a44e548adecf" />
+					<attribute id="DisplayName" type="TranslatedString" handle="h6ef297bfgbb5fg4a26gc68ag9df2b827b29b" version="2" />
+					<attribute id="Icon" type="FixedString" value="Item_FOR_Spear_TrueSoul" />
+					<attribute id="Stats" type="FixedString" value="JWLEC_CHI_WPN_Spear_Shadow_UP1" />
+					<attribute id="Description" type="TranslatedString" handle="hbc887822g28c4g0820g3531g664908fe0d99" version="2" />
+					<attribute id="EquipmentTypeID" type="guid" value="cb322434-365d-47bf-8357-e2f202dfb129" />
+					<children>
+						<node id="OnDestroyActions">
+							<children>
+								<node id="Action">
+									<attribute id="ActionType" type="int32" value="26" />
+									<children>
+										<node id="Attributes">
+											<attribute id="Animation" type="FixedString" value="" />
+											<attribute id="Conditions" type="LSString" value="" />
+											<attribute id="ActivateSoundEvent" type="FixedString" value="3ea82655-5140-4287-9ab8-794559f182d3" />
+											<attribute id="PlayOnHUD" type="bool" value="False" />
+										</node>
+									</children>
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>
